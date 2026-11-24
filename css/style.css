@@ -575,3 +575,24 @@ img{
     left: 65%;
     transform: translate(-50%, -50%);
 }
+
+.made-to-move-section h2 {
+    font-family: "Roboto", sans-serif;
+    font-size: 150px;
+    font-weight: var(--font-weight-bold);
+    color: var(--lightcreme);
+    text-align: center;
+    line-height: 0.9;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-shadow: 3px 4px 2px rgba(0, 0, 0, 0.25);
+}
+
+.made-to-move-section h2 span {
+    font-family: "Taprom", cursive;
+    font-size: 100px;
+    font-weight: var(--font-weight-normal);
+    text-transform: lowercase;
+    position: relative;
+    top: 5px;
+}
