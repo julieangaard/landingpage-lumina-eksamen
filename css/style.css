@@ -596,3 +596,32 @@ img{
     position: relative;
     top: 5px;
 }
+
+/* accessories */
+.accessories-section {
+    width: 100%;
+    padding: 80px 8%;
+    background-color: var(--offwithe);
+}
+
+.accessories-section h2 {
+    font-family: "Lora", serif;
+    font-size: 80px;
+    font-weight: var(--font-weight-semibold);
+    color: var(--secondary-color);
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.accessories-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 0px;
+}
+
+.accessory-img {
+    flex: 1;
+    min-width: 0;
+    height: 300px;
+    overflow: hidden;
+}
