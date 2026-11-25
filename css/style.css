@@ -624,4 +624,42 @@ img{
     min-width: 0;
     height: 300px;
     overflow: hidden;
+}.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 8%; 
+    background-color: var(--offwithe);
+
+}
+
+.footer-logo {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-socials img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.footer-links { 
+    display: flex;
+    padding: 15px 10px;
+    gap: 30px; 
+}
+
+.footer-links > a {
+    color:var(--secondary-color);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: var(--font-weight-normal);
+    font-family:"Roboto", sans-serif;
+}
+
+.footer-links > a:hover{
+    color: var(--secondary-color);
+    text-decoration: underline;
 }
