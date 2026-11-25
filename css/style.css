@@ -615,14 +615,12 @@ img{
 
 .accessories-grid {
     display: flex;
-    justify-content: space-between;
     gap: 0px;
 }
 
 .accessory-img {
     flex: 1;
     min-width: 0;
-    height: 300px;
     overflow: hidden;
     height: 500px;
     border-radius: 120px 120px 0 0;
