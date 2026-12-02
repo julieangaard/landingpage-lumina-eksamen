@@ -3,18 +3,18 @@
 
 :root {
 /* colors */
---primary-color:#DAA691;
---secondary-color:#533E3A;
+--primary-color:#C68D97;
+--secondary-color:#4E1821;
 
 
 --white:#ffffff;
 --offwithe: #F7F6F1; 
---dustyrosa: #BB8585; 
---warmpeach: #DAA691; 
---darkpeach: #B07B65; 
---lightcreme: #ede8cc; 
+--dustyrosa: #C68D97; 
+--darkrosa: #9f6c76; 
+--ligthbordeaux: #ab6471; 
+--lightcreme: #F4F0DA; 
 --lightgreen: #e5e3bd; 
---olivegreen: #A8A383;
+--olivegreen: #DED8B6;
 --darkbordeaux: #833B3A; 
 
 
@@ -231,7 +231,7 @@ img{
 }
 
 .hero-button:hover {
-    background-color: var(--darkpeach);
+    background-color: var(--ligthbordeaux);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
@@ -568,7 +568,7 @@ img{
 }
 
 .app-button:hover {
-    background-color: var(--darkpeach);
+    background-color: var(--ligthbordeaux);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
@@ -667,7 +667,7 @@ img{
 }
 
 .accessories-button:hover {
-    background-color: var(--darkpeach);
+    background-color: var(--ligthbordeaux);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
