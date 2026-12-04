@@ -178,7 +178,6 @@ header label {
     object-fit: contain;
 }
 
-
 .search-results {
     position: fixed;
     top: 100px;
@@ -199,6 +198,32 @@ header label {
     padding: 20px;
 }
 
+.search-results.active {
+    right: 0;
+}
+
+.search-product-image {
+    width: 70px;
+    height: 70px;
+}
+
+.search-product-title {
+    font-size: var(--font-size-medium);
+    font-family: "Roboto", sans-serif;
+    color: var(--secondary-color);
+}
+
+.search-product-price {
+    font-size: small;
+    font-family: "Roboto", sans-serif;
+    color: var(--secondary-color);
+}
+
+.no-products {
+    font-size: small;
+    font-family: "Roboto", sans-serif;
+    color: var(--secondary-color);
+}
 
 /* Hero-sektion */
 img{
