@@ -1,6 +1,7 @@
 "use strict";
 
 const searchInput = document.getElementById("search-input");
+console.log(searchInput);
 const searchContainer = document.querySelector(".search-container");
 const searchButton = document.getElementById("search-button");
 const searchResults = document.querySelector("#search-results");
@@ -20,27 +21,33 @@ function searchProducts(products) {
 }
 
 function updateProducts() {
+    console.log("Søgningen bliver aktiveret");
+
     const filteredProducts = searchProducts(products);
+
+    console.log("Fundne produkter:", filteredProducts);
+
     displayProducts(filteredProducts);
 
-    if (searchInput.value.trim() !== "") {
-        searchResults.classList.add("active");
-    } else {
-        searchResults.classList.remove("active");
-    }
+    searchResults.classList.add("active");
 }
 
-searchInput.addEventListener("input", updateProducts);
+searchInput.addEventListener("input", function() {
+    console.log("Der bliver skrevet i søgefeltet");
+    updateProducts();
+});
 
 searchButton.addEventListener("click", function() {
     searchContainer.classList.toggle("active");
+    toggleSearchPanel();
+    
 });
 
 function displayProducts(productsToDisplay) {
     searchResults.innerHTML = '';
 
     if (productsToDisplay.length === 0) {
-        searchResults.innerHTML = '<p class="no-products">Ingen produkter fundet.</p>';
+        searchResults.innerHTML = '<p class="no-products">Product not found.</p>';
         return;
     }
 
@@ -59,5 +66,15 @@ function displayProducts(productsToDisplay) {
 
         searchResults.appendChild(productCard);
     });
+}
+
+function toggleSearchPanel() {
+
+    if (searchResults.classList.contains("active")) {
+        searchResults.classList.remove("active");
+    } else {
+        searchResults.classList.add("active");
+    }
+
 }
 
