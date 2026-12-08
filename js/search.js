@@ -1,11 +1,9 @@
 "use strict";
 
 const searchInput = document.getElementById("search-input");
-console.log(searchInput);
 const searchContainer = document.querySelector(".search-container");
 const searchButton = document.getElementById("search-button");
 const searchResults = document.querySelector("#search-results");
-console.log(products); 
 
 function searchProducts(products) {
 
@@ -21,19 +19,12 @@ function searchProducts(products) {
 }
 
 function updateProducts() {
-    console.log("Søgningen bliver aktiveret");
-
     const filteredProducts = searchProducts(products);
-
-    console.log("Fundne produkter:", filteredProducts);
-
     displayProducts(filteredProducts);
-
     searchResults.classList.add("active");
 }
 
 searchInput.addEventListener("input", function() {
-    console.log("Der bliver skrevet i søgefeltet");
     updateProducts();
 });
 
@@ -60,7 +51,7 @@ function displayProducts(productsToDisplay) {
             <img src="${product.image}" alt="${product.name}" class="search-product-image">
             <div class="search-product-info">
                 <h3 class="search-product-title">${product.name}</h3>
-                <p class="search-product-price">${product.price.toLocaleString('da-DK')} DKK</p>
+                <p class="search-product-price">${product.price.toLocaleString('da-DK')} kr.</p>
             </div>
         `;
 
@@ -77,4 +68,3 @@ function toggleSearchPanel() {
     }
 
 }
-
