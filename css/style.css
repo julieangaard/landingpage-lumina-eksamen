@@ -464,7 +464,7 @@ header label {
     margin-bottom: 10px;
 }
 
-.led-section p {
+.led-section span {
     font-family: "Roboto", sans-serif;
     font-size: var(--font-size-large);
     color: var(--secondary-color);
