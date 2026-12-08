@@ -728,7 +728,7 @@ header label {
 }
 
 .accessory-img {
-    flex: 1;
+    width: 33.333%;
     min-width: 0;
     overflow: hidden;
     height: 500px;
